@@ -1,4 +1,4 @@
-const CACHE='scout-volley-shell-v37';
+const CACHE='scout-volley-shell-v38';
 const FILES=['./','./index.html','./manifest.webmanifest','./icons/scout-volley.svg'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(path=>new Request(path,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('scout-volley-shell-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
