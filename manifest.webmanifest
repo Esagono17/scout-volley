@@ -1,1 +1,19 @@
-{"name":"Scout Volley","short_name":"Scout Volley","start_url":"./","scope":"./","display":"standalone","background_color":"#f3f6f8","theme_color":"#102a43","lang":"it","description":"Scout pallavolo offline con archivio e statistiche di stagione","icons":[]}
+{
+  "name": "Scout Volley",
+  "short_name": "Scout Volley",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#282431",
+  "theme_color": "#282431",
+  "lang": "it",
+  "description": "Scout pallavolo offline con archivio e statistiche di stagione",
+  "icons": [
+    {
+      "src": "icons/scout-volley.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
