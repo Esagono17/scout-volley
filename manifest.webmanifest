@@ -4,8 +4,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#282431",
-  "theme_color": "#282431",
+  "background_color": "#003f32",
+  "theme_color": "#003f32",
   "lang": "it",
   "description": "Scout pallavolo offline con archivio e statistiche di stagione",
   "icons": [
@@ -13,7 +13,7 @@
       "src": "icons/scout-volley.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
